@@ -1,5 +1,7 @@
 # Next POI on route
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A Karoo bicycle computer extension that shows upcoming POIs (Points of Interest) on the active route directly in the RideView custom field. Displays POI name, route-following distance, and estimated time of arrival.
 
 ## Features
@@ -14,7 +16,10 @@ A Karoo bicycle computer extension that shows upcoming POIs (Points of Interest)
 
 ## Screenshots
 
-_Add screenshots here_
+<!-- Add screenshots of the field in action on Karoo here -->
+<!-- Example: ![Route POIs field on Karoo](screenshots/field-on-route.png) -->
+
+_Screenshots coming soon_
 
 ## Installation
 
@@ -27,8 +32,8 @@ _Add screenshots here_
 
 ```bash
 # Clone the repository
-git clone <repo-url>
-cd Karoo-next-POI-App
+git clone https://github.com/masiina/Karoo-Next-Poi.git
+cd Karoo-Next-Poi
 
 # Build the debug APK
 ./gradlew assembleDebug
@@ -130,7 +135,7 @@ Unit tests cover:
 
 ## License
 
-_Specify license here_
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgements
 
