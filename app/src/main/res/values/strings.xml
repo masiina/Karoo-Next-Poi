@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="extension_name">Next POI on route</string>
+    <string name="poi_list_name">Route POIs</string>
+    <string name="poi_list_desc">Shows upcoming POIs on the active route with distance and estimated time</string>
+    <string name="action_scroll_up">POI list up</string>
+    <string name="action_scroll_down">POI list down</string>
+</resources>

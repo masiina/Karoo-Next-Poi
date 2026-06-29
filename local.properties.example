@@ -1,0 +1,4 @@
+# Copy to local.properties and fill in your GitHub credentials
+# GitHub Packages requires authentication even for public repos
+gpr.user=your_github_username
+gpr.key=your_github_personal_access_token

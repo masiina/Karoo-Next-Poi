@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="poi_highlight">#FF6200EE</color>
+    <color name="poi_normal">#FFFFFFFF</color>
+    <color name="poi_dimmed">#FF888888</color>
+    <color name="poi_background">#FF1A1A1A</color>
+    <color name="poi_header">#FFBB86FC</color>
+</resources>

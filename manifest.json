@@ -1,0 +1,12 @@
+{
+  "label": "Karoo POI",
+  "packageName": "karoo.next.poi.on.route",
+  "iconUrl": "https://github.com/masiina/Karoo-next-POI-App/releases/latest/download/ic_poi.png",
+  "latestApkUrl": "https://github.com/masiina/Karoo-next-POI-App/releases/latest/download/app.apk",
+  "latestVersion": "1.0",
+  "latestVersionCode": 1,
+  "developer": "masiina",
+  "description": "Shows upcoming POIs on the active route with distance and estimated time of arrival in RideView.",
+  "releaseNotes": "Initial release",
+  "tags": ["navigation"]
+}

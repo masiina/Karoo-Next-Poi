@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExtensionInfo
+    displayName="@string/extension_name"
+    icon="@drawable/ic_poi"
+    id="karoo-next-poi">
+
+    <DataType
+        description="@string/poi_list_desc"
+        displayName="@string/poi_list_name"
+        graphical="true"
+        icon="@drawable/ic_poi_field"
+        typeId="poi-list" />
+
+    <BonusAction
+        displayName="@string/action_scroll_up"
+        actionId="scroll-up" />
+
+    <BonusAction
+        displayName="@string/action_scroll_down"
+        actionId="scroll-down" />
+
+</ExtensionInfo>
